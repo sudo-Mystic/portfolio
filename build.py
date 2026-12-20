@@ -337,7 +337,7 @@ def page(item, root, content, indexable=True):
 {metadata(title, description, item["path"], root, indexable)}
 <script src="{root}{asset("theme.js")}"></script>
 <link rel="stylesheet" href="{root}{asset("site.css")}">
-<link rel="stylesheet" href="{root}{asset("motion.css")}">\n<link rel="stylesheet" href="{root}{asset("retro.css")}">
+<link rel="stylesheet" href="{root}{asset("motion.css")}">\n<link rel="stylesheet" href="{root}assets/retro.css">
 <script src="{root}{asset("site.js")}" defer></script>
 {study_script}
 {schema}</head>
