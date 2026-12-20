@@ -2,7 +2,7 @@
 
 [Live portfolio](https://sudo-mystic.github.io/portfolio/)
 
-Project descriptions, links and case study text live in `source/projects.py`. The shared page layout and page-specific content live in `build.py`. The site uses a deliberately old-web, late-1990s personal-homepage presentation: browser-default serif type, plain blue links, simple borders and a fixed-width document feel. The visual layer is in `assets/retro.css`.
+Project descriptions, links and case study text live in `source/projects.py`. The shared page layout and page-specific content live in `build.py`.
 
 Run `python3 build.py` after editing the source and commit the generated HTML and sitemap alongside it. Use `python3 build.py --check` to check that the published files match the source. No Python packages are required.
 

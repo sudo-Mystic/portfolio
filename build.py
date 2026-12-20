@@ -337,7 +337,7 @@ def page(item, root, content, indexable=True):
 {metadata(title, description, item["path"], root, indexable)}
 <script src="{root}{asset("theme.js")}"></script>
 <link rel="stylesheet" href="{root}{asset("site.css")}">
-<link rel="stylesheet" href="{root}{asset("motion.css")}">\n<link rel="stylesheet" href="{root}assets/retro.css">
+<link rel="stylesheet" href="{root}{asset("motion.css")}">
 <script src="{root}{asset("site.js")}" defer></script>
 {study_script}
 {schema}</head>
@@ -369,13 +369,12 @@ def simple_page():
 <html lang="en">
 <head>
 {metadata("Simple view · " + NAME, DESCRIPTION, "simple/", "../", False)}
-<meta name="color-scheme" content="light">
+<meta name="color-scheme" content="light dark">
 <style>
   body {{ font: 1.0625rem/1.65 system-ui, sans-serif; max-width: 43rem; margin: 3rem auto; padding: 0 1.25rem; }}
   li + li {{ margin-block-start: .65rem; }}
   a {{ overflow-wrap: anywhere; }}
 </style>
-<link rel="stylesheet" href="../assets/retro.css">
 </head>
 <body>
 <header><a href="../">Editor view</a></header>
