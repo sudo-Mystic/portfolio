@@ -369,12 +369,13 @@ def simple_page():
 <html lang="en">
 <head>
 {metadata("Simple view · " + NAME, DESCRIPTION, "simple/", "../", False)}
-<meta name="color-scheme" content="light">\n<link rel="stylesheet" href="../assets/retro.css">
+<meta name="color-scheme" content="light">
 <style>
   body {{ font: 1.0625rem/1.65 system-ui, sans-serif; max-width: 43rem; margin: 3rem auto; padding: 0 1.25rem; }}
   li + li {{ margin-block-start: .65rem; }}
   a {{ overflow-wrap: anywhere; }}
 </style>
+<link rel="stylesheet" href="../assets/retro.css">
 </head>
 <body>
 <header><a href="../">Editor view</a></header>
