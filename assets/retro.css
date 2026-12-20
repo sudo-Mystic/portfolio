@@ -1,0 +1,108 @@
+/* A deliberately hand-made 1996 homepage. No modern design-system polish. */
+:root {
+  color-scheme: light;
+  --editor: #000066;
+  --chrome: #000066;
+  --sidebar: #ffffff;
+  --panel: #ffffff;
+  --hover: #eeeeff;
+  --selected: #eeeeff;
+  --line: #808080;
+  --text: #000000;
+  --muted: #222222;
+  --quiet: #555555;
+  --accent: #0000ee;
+  --accent-ink: #ffffff;
+  --sans: "Times New Roman", Times, serif;
+  --mono: "Courier New", Courier, monospace;
+}
+* { box-sizing: border-box; }
+html { min-height: 100%; background: #000066; }
+body {
+  display: block; min-height: 100vh; height: auto; margin: 0;
+  padding: 0 12px 20px; background: #000066; color: #000;
+  font: 16px/1.45 "Times New Roman", Times, serif;
+}
+a { color: #0000ee; text-decoration: underline; }
+a:visited { color: #551a8b; }
+a:hover { color: #ff0000; }
+button, input { font: inherit; color: #000; }
+.titlebar {
+  display: block; max-width: 900px; margin: 12px auto 0; padding: 9px 12px;
+  border: 3px ridge #c0c0c0; background: #000066; color: #fff;
+}
+.brand { display: inline-flex; align-items: center; gap: 8px; color: #ffff00; font: bold 25px "Times New Roman", Times, serif; text-decoration: none; }
+.brand:visited, .title-github:visited { color: #ffff00; }
+.brand img { width: 28px; height: 28px; border: 1px solid #fff; border-radius: 0; }
+.brand-period { color: #ffcc00; }
+.title-github { float: right; margin: 5px 4px; color: #ffff00; text-decoration: underline; }
+.quick-open, .activitybar, .explorer, .explorer-resizer, .editor-tabs, .breadcrumbs, .terminal, .skip-link, #jump-dialog { display: none !important; }
+.workspace { display: block; max-width: 900px; margin: 0 auto; border: 3px ridge #c0c0c0; background: #fff; }
+.editor { display: block; min-height: 0; }
+main { display: block; overflow: visible; }
+.editor-document {
+  width: auto; max-width: none; margin: 0; padding: 22px 26px;
+  background: #fff; color: #000;
+}
+.editor-document h1 {
+  margin: 0 0 8px; color: #000080; font: bold 30px/1.2 "Times New Roman", Times, serif;
+  letter-spacing: 0; text-align: center; text-transform: none;
+}
+.editor-document h2, .theme-options legend {
+  margin: 18px 0 6px; padding: 3px 6px; border: 2px ridge #c0c0c0;
+  background: #000080; color: #fff; font: bold 19px "Times New Roman", Times, serif;
+}
+.welcome-intro { display: flex; align-items: center; justify-content: center; gap: 14px; text-align: left; }
+.welcome-intro img { width: 58px; height: 58px; border: 2px ridge #808080; border-radius: 0; }
+.welcome-intro h1 { text-align: left; }
+.welcome-intro p { margin: 0; color: #333; font: italic 16px "Times New Roman", Times, serif; }
+.document-intro { margin: 12px 0; color: #222; font: 18px "Times New Roman", Times, serif; text-align: center; }
+.document-hero { display: block; }
+.welcome-grid, .welcome-bottom { display: block; margin: 14px 0 0; padding: 0; border: 0; }
+.welcome-grid section, .welcome-bottom section { margin: 14px 0; }
+.start-list, .project-list, .link-row { margin: 6px 0 14px; padding-left: 28px; list-style: disc; }
+.start-list a, .start-list button, .link-row a {
+  display: inline; min-height: 0; padding: 0; color: #0000ee; font: 16px "Times New Roman", Times, serif;
+  text-decoration: underline;
+}
+.start-list .icon, .link-row .icon, .project-list .icon { display: none; }
+.project-list li { margin: 8px 0; padding: 5px 8px; border-bottom: 1px dotted #888; }
+.project-list a { display: block; padding: 0; border: 0; color: #000; }
+.project-list strong { display: inline; color: #0000ee; font: bold 16px "Times New Roman", Times, serif; text-decoration: underline; }
+.project-list small { display: block; margin-left: 0; color: #222; font: 15px "Times New Roman", Times, serif; }
+.welcome-bottom p, .document-section p { margin: 6px 0; color: #222; font: 16px "Times New Roman", Times, serif; }
+.link-row { display: flex; gap: 0 20px; flex-wrap: wrap; }
+.stack { display: block; margin: 10px 0; padding-left: 24px; list-style: disc; }
+.stack li { display: inline; margin-right: 12px; padding: 0; border: 0; border-radius: 0; color: #333; font: 15px "Courier New", monospace; }
+.document-button {
+  display: inline; min-height: 0; margin: 8px 12px 8px 0; padding: 0;
+  border: 0; border-radius: 0; background: transparent; color: #0000ee;
+  font: 16px "Times New Roman", Times, serif; text-decoration: underline;
+}
+.document-button:visited { color: #551a8b; }
+.document-section { margin-top: 16px; padding: 0; border: 0; }
+.details-list { display: block; margin: 8px 0; padding-left: 28px; list-style: disc; }
+.details-list li { margin: 8px 0; color: #222; }
+.details-list strong { color: #000; font-weight: bold; }
+.details-list strong::after { content: ": "; color: #000; }
+.statusbar {
+  display: block; max-width: 900px; margin: 0 auto; padding: 7px 12px;
+  border: 3px ridge #c0c0c0; background: #c0c0c0; color: #000;
+  font: 13px "Courier New", monospace;
+}
+.statusbar a, .statusbar button, .status-language {
+  display: inline; padding: 0; color: #000; background: transparent; text-decoration: none;
+}
+.status-language { float: right; }
+.statusbar .icon { display: none; }
+#main:focus { outline: none; }
+.theme-options { border: 0; }
+.theme-option { display: inline-flex; margin: 6px; padding: 5px; border: 2px ridge #c0c0c0; border-radius: 0; background: #eee; }
+@media (max-width: 600px) {
+  body { padding: 0 5px 12px; }
+  .titlebar { margin-top: 5px; }
+  .editor-document { padding: 16px 12px; }
+  .welcome-intro { flex-wrap: wrap; }
+  .editor-document h1 { font-size: 25px; }
+  .status-language { float: none; display: block; margin-top: 4px; }
+}
